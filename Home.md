@@ -2,7 +2,10 @@
 
 ## Overview
 
-This environment is a low-fidelity abstraction of the video game Minecraft, built using graphs and Python data structures. It is being used to experiment with RL algorithms and to find best policies (i.e. those that match or complement the observed behaviors of human agents when they play the SAR scenario in Minecraft.) The purpose of this project is to develop computational models that can later be applied to NPC's in Minecraft in order to asist a human agent playing the SAR scenario alongside the computer agent in real-time.
+This environment is a low-fidelity abstraction of the video game Minecraft, built using graphs and Python data structures. It is being used to experiment with RL algorithms and to find best policies (i.e. those that match or complement the observed behaviors of human agents when they play the SAR scenario in Minecraft.) 
+
+The purpose of this project is to develop computational models that can later be applied to NPC's in Minecraft in order to asist a human agent with their tasks while playing the SAR scenario. Our assumption is that such models can be derived through RL experiments in our much simpler graph environment, rather than RL experiments in the more complex environment of the actual Minecraft game.
+
 
 ## Documentation
 
