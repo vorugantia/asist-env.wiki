@@ -9,7 +9,7 @@ The purpose of this project is to develop computational models that can later be
 
 ## Documentation
 
-The documentation outlines how the graphical model has been defined and how to run RL experiments with it.
+This short documentation outlines how the graphical model has been defined and how to run RL experiments with it.
 
 1. [Graph](https://github.com/vorugantia/asist-env/wiki/Graph)
 2. [User studies](https://github.com/vorugantia/asist-env/wiki/User-studies)
