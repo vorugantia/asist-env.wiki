@@ -2,9 +2,9 @@
 
 ## Overview
 
-This environment is a low-fidelity abstraction of the video game Minecraft, built using graphs and Python data structures. It is being used to experiment with RL algorithms and to find best policies (i.e. those that match or complement the observed behaviors of human agents when they play the search and rescue (SAR) scenario in Minecraft.) 
+This environment is a low-fidelity abstraction of the video game Minecraft, built using graphs and Python data structures. It is being used to run RL experiments. The goal is to build models that closely represent the observed behaviors and mental states of human agents when they play the search & rescue (SAR) scenario in Minecraft.
 
-The purpose of this project is to develop computational models that can later be applied to NPC's in Minecraft that play the SAR scenario like human agents (or perhaps better). Our assumption is that such models can be derived through RL experiments in this much simpler graph environment, in place of running RL experiments directly in the more complex Minecraft environment.
+We hope these advancements will help to develop computational models directly in Minecraft, using an AI-controlled agent, that can play Minecraft SAR in partnership with a human agent in order to assist the human agent with tasks. The overarching end goal is to promote research in human-robot teamwork and the artificial simulation of a cognitive skill called [Theory of Mind](https://en.wikipedia.org/wiki/Theory_of_mind). Our assumption is that such computational models can be derived through RL experiments in this much simpler graph environment that we propose, in place of running RL experiments directly in the more complex Minecraft environment.
 
 Read more about how Minecraft is used for SAR scenarios [here](https://www.microsoft.com/en-us/research/blog/microsoft-challenge-minecraft-collaborative-ai/).
 
