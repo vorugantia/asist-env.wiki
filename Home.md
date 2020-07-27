@@ -12,6 +12,6 @@ Read more about how Minecraft is used to build SAR scenarios and experiment with
 ## Documentation
 
 1. [Graph](https://github.com/vorugantia/asist-env/wiki/Graph)
-2. [Player runs](https://github.com/vorugantia/asist-env/wiki/Player-runs)
-3. [Reinforcement learning](https://github.com/vorugantia/asist-env/wiki/Reinforcement-learning)
-4. [RL experiment log](https://github.com/vorugantia/asist-env/wiki/_RL-experiment-log)
+2. [Reinforcement learning](https://github.com/vorugantia/asist-env/wiki/Reinforcement-learning)
+3. [RL experiment log](https://github.com/vorugantia/asist-env/wiki/_RL-experiment-log)
+4. [User studies](https://github.com/vorugantia/asist-env/wiki/User-studies)
