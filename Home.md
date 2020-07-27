@@ -6,7 +6,7 @@ This environment is a low-fidelity abstraction of the video game Minecraft, buil
 
 We hope that these advancements will help to build and apply computational models to an AI-controlled agent in Minecraft, such that the AI agent can play Minecraft SAR in partnership with a human agent in order to assist the human with tasks. The overarching objective is to advance research in human-robot teamwork and the artificial simulation of a cognitive skill called [Theory of Mind](https://en.wikipedia.org/wiki/Theory_of_mind). Our assumption is that such computational models can be derived through RL experiments in this much simpler graph environment that we propose, in place of running RL experiments directly in the more complex Minecraft environment.
 
-Read more about how Minecraft is used to build SAR scenarios and experiment with AI-based agents [here](https://www.microsoft.com/en-us/research/blog/microsoft-challenge-minecraft-collaborative-ai/).
+Read more about how Minecraft is used to build SAR scenarios and experiment with AI agents [here](https://www.microsoft.com/en-us/research/blog/microsoft-challenge-minecraft-collaborative-ai/).
 
 
 ## Documentation
