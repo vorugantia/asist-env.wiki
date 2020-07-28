@@ -1,1 +1,1 @@
-![Test](https://github.com/vorugantia/asist-env/blob/master/docs/sparky_demo_player_run.mp4)
+![](https://github.com/vorugantia/asist-env/blob/master/docs/sparky_player_demo_run.gif)
