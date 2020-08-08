@@ -115,7 +115,7 @@ The two config lines for `[Network]` assure that we are running a NN with 3 hidd
 type='MPIPBTMetaLearner'
 pbt = False
 num_mevals = 1
-learners_map = {'configs/MADDPG/Agent-Asist.ini': ['AsistEnv-v0']}
+learners_map = {'configs/MADDPG/Agent-Asist.ini': ['AsistEnv-v0']} ; <- IMPORTANT
 num_learners_maps = 1
 num_menvs_per_learner_map = 1
 
@@ -189,6 +189,7 @@ python shiva -c MADDPG/Gym-Asist.ini
 ## Config issues
 
 Might have to turn the following lines into 1-element tuples (as of August 2020):
-TODO
+# TODO
 
 ## Tensorflow
+# TODO
