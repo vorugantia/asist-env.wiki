@@ -48,7 +48,8 @@ We are now ready to make our own configuration file within Shiva. Firstly, add t
 import AsistEnv
 ```
 
-Now, we will create two .ini files in `Control-Tasks/shiva/configs`. These config files contain the hyperparameters and other options for running RL experiments using a particular algorithm. As an example, here we will show the two config files for the MADDPG algorithm. 
+Now, we will create two .ini files in `Control-Tasks/shiva/configs`. These config files contain the hyperparameters and other options for running RL experiments using a particular algorithm. Here are two example config files needed to run the MADDPG algorithm on our environment. (
+(MADDPG is the only algorithm on Shiva that works with a custom environment as of August 2020, but single agent algorithms like PPO or DQN are coming soon. Go to `Control-Tasks/shiva/configs/<algorithm name>`, copy one of the preexisting config files (i.e. `Gym-Cartpole.ini`) and rename it to `Gym-Asist.ini`, and then adjust the hyperparameters accordingly.)
 
 `./MADDPG/Agent-Asist.ini`:
 ```
@@ -179,8 +180,6 @@ log_verbosity = {
     }
 ```
 
-This example can be easily replicated for other single agent algorithms like PPO or DQN (better for our project). Just go to the `Control-Tasks/shiva/configs/<algorithm name>` directory, copy one of the preexisting config files (I used `Gym-Cartpole.ini`) and rename it to `Gym-Asist.ini`, and then adjust the hyperparameters accordingly.
-
 Finally, to run the algorithm on our environment (MADDPG algorithm in this case), call the following line in `Control-Tasks/shiva`:
 ```
 python shiva -c MADDPG/Gym-Asist.ini
@@ -188,8 +187,13 @@ python shiva -c MADDPG/Gym-Asist.ini
 
 ## Config issues
 
-Might have to turn the following lines into 1-element tuples (as of August 2020):
+Might have to turn the following lines into 1-element tuples:
 # TODO
 
 ## Tensorflow
-# TODO
+
+After calling `python shiva -c <name>` and while the process is running, open another terminal and navigate to `Control-Tasks/shiva/runs/Gym-AsistEnv`. Run the following command:
+```
+tensorboard --logdir=<BUILD>
+```
+where `<BUILD>` is the name of the most recently added directory (all of the directories have timestamps in their names that indicate when the process began running.
