@@ -187,8 +187,30 @@ python shiva -c MADDPG/Gym-Asist.ini
 
 ## Config issues
 
-Might have to turn the following lines into 1-element tuples:
-# TODO
+(As of August 2020) Might have to manually change the following lines:
+
+`Control-Tasks/shiva/shiva/algorithms/MADDPGAlgorithm.py`:
+```
+# Change line 43 to:
+self.critic_input_size += sum((self.action_space[role]['acs_space'], )) + self.observation_space[role]
+```
+
+`Control-Tasks/shiva/shiva/agents/DDPGAgent.py`:
+```
+# Change line 35 to:
+self.actor_output = (self.discrete, )
+# Change line 40 to:
+self.actor_output = (self.continuous, )
+```
+
+`Control-Tasks/shiva/shiva/learners/MPILearner.py`:
+```
+# Change line 157 to:
+try:
+    self.reward_per_episode = sum(rewards.squeeze())
+except:
+    self.reward_per_episode = rewards.squeeze()
+```
 
 ## Tensorflow
 
