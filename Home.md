@@ -2,12 +2,13 @@
 
 ## Overview
 
-This environment is a low-fidelity abstraction of the video game Minecraft, built using graphs and Python data structures. It is currently being used to run RL experiments. The goal is to build models that closely represent the observed behaviors and mental states of human agents when they play the search & rescue (SAR) scenario in Minecraft.
+This environment is a low-fidelity abstraction of the video game Minecraft, built using graphs and Python data structures. It is currently being used to run RL experiments. Currently, we are trying to build models that can closely represent the observed behaviors and mental states of human agents when they play the search & rescue (SAR) scenario in Minecraft.
 
-We hope that these advancements will help in building computational models for an AI-controlled agent in Minecraft, such that the AI agent can play Minecraft SAR in partnership with a human agent and assist the human with tasks. The overarching objective is to advance research in human-robot teamwork and the artificial simulation of a cognitive skill called [Theory of Mind](https://en.wikipedia.org/wiki/Theory_of_mind). Our assumption is that such computational models can be derived through RL experiments in this much simpler graph environment that we propose, in place of running RL experiments directly in the more complex Minecraft environment.
+The overarching objective is to advance research in human-robot teamwork by simulating a cognitive skill called [Theory of Mind](https://en.wikipedia.org/wiki/Theory_of_mind) (ToM). Our approach is to build computational models of ToM using reinforcement learning. Because Minecraft is a complex environment (i.e. graphics, many different kinds of objects), we propose the graph environment as a much simpler space for RL experimentation. After training policies in the graph, we aim to go back to Minecraft and hook those policies up to an AI-controlled player in Minecraft. Here our assumption is that the "best" policy that we train in the graph would translate over to Minecraft and be a "best" policy there too, without having to run RL experiments directly in Minecraft.
+
+[Project Malmo](https://www.microsoft.com/en-us/research/project/project-malmo/), developed at Microsoft Research, provides us with all the tools we need to eventually transition from a graph environment to a Minecraft environment. Additionally, Project Malmo provides data collecting tools within Minecraft that helps for user studies.
 
 Read more about how Minecraft is used to build SAR scenarios and experiment with AI agents [here](https://www.microsoft.com/en-us/research/blog/microsoft-challenge-minecraft-collaborative-ai/).
-
 
 ## Documentation
 
