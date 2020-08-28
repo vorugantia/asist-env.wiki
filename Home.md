@@ -12,7 +12,13 @@ Read more about how Minecraft is used to build SAR scenarios and experiment with
 
 ## Documentation
 
-The code for this project lives in `AsistEnv/asist_env`. See the following pages for more information on each aspect of the project.
+The code for this project lives in `AsistEnv/asist_env`. Install our required packages using pip:
+
+```
+pip install -r requirements.txt
+```
+
+See the following pages for more info on each aspect of the project:
 
 1. [Graph](https://github.com/vorugantia/asist-env/wiki/Graph)
 2. [Reinforcement learning](https://github.com/vorugantia/asist-env/wiki/Reinforcement-learning)
