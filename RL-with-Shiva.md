@@ -1,10 +1,10 @@
-## Intro
+## Overview
 
 Shiva is a (soon to be) open-source deep RL learning pipeline that offers various modular algorithms as well as analytics tools (i.e. Tensorboard) for your custom RL environment. The RL environment should be [Gym-like](https://medium.com/@apoddar573/making-your-own-custom-environment-in-gym-c3b65ff8cdaa), i.e. it should follow the same structural conventions as [Open AI Gym](https://gym.openai.com/) environments. We have organized our project space accordingly to be able to run experiments using the Shiva interface.
 
 This tutorial briefly explains how to set up Shiva experiments for our RL environment. In summation, we will [make a custom .ini config file](https://github.com/nflux/Control-Tasks/tree/master/shiva/configs) for our RL environment. For any more information, please refer to the [Shiva project documentation](https://github.com/nflux/Control-Tasks).
 
-NOTE: As of 2020, MADDPG is the only algorithm in Shiva that can work with a custom Gym environment, but DQN and PPO should be coming very soon. Please refer to the ICT branch of the Shiva project for updates.
+####NOTE: As of 2020, MADDPG is the only algorithm in Shiva that can work with a custom Gym environment, but DQN and PPO should be coming very soon. Please refer to the ICT branch of the Shiva project for updates.
 
 ## Requirements
 
