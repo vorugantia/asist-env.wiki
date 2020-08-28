@@ -14,7 +14,7 @@ The graph we propose was based off of a [search & rescue map built in Minecraft]
 
 <p align="center"> room 1 &#8594; portal 1/2 &#8594; portal 2/1 &#8594; room 2 </p>
 
-* There is a pair of (orange) nodes for each portal in the Minecraft map. Each one connects 
+* Objective is to triage as many victims (visit yellow/green nodes) as possible within a "time limit", i.e. a threshold determined by cost function.
 
 
 ## RL environment definitions
