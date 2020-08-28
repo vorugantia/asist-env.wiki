@@ -14,11 +14,4 @@ The graph we propose was based off of a [search & rescue map built in Minecraft]
 
 <p align="center"> room 1 &#8594; portal 1/2 &#8594; portal 2/1 &#8594; room 2 </p>
 
-* Objective is to triage as many victims (visit yellow/green nodes) as possible within a "time limit", i.e. a threshold determined by cost function (see below)
-
-
-## RL environment definitions
-
-This section details our current definitions for observation space and action space used for RL experimentation.
-
-While it is subject to change, we are currently trying to perform *model-free RL with a global observation space and a local action space.*
+* Objective is to triage as many victims (visit yellow/green nodes) as possible within a "time limit", (this would be a threshold determined by cost function - see reinforcement learning page.)
