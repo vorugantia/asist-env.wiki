@@ -1,1 +1,3 @@
+Another element of this project is that we want to compare rescue policies trained in RL experiments with human rescue strategies, when humans play the search & rescue game in Minecraft. Below is a demo run from a user study in the Minecraft map, and their order of rooms visited/victims rescued is shown in our graph.
+
 ![](https://github.com/vorugantia/asist-env/blob/master/docs/sparky_player_demo_run.gif)
