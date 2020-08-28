@@ -6,6 +6,9 @@ The graph we propose was based off of a search & rescue map built in Minecraft (
 
 ## Basic definitions
 
+* There are three types of nodes: room node (blue), portal node (orange), victim node (yellow for "critical" victims, green for "non-critical" victims)
+
+
 ## RL environment definitions
 
 This section details our current definitions for observation space and action space used for RL experimentation.
