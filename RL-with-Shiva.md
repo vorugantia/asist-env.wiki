@@ -220,4 +220,4 @@ After calling `python shiva -c <name>` and while the process is running, open an
 ```
 tensorboard --logdir=<BUILD>
 ```
-where `<BUILD>` is the name of the most recently added directory (all of the directories have timestamps in their names that indicate when the process began running.
+where `<BUILD>` is the name of the most recently added/updated directory (all of the directories have timestamps in their names that indicate when the process began running.)
