@@ -18,4 +18,8 @@ The graph we propose was based off of a [search & rescue map built in Minecraft]
 
 ## Code organization
 
+The graph data structure and class functions are all located in the [`graph/` folder](https://github.com/vorugantia/asist-env/tree/master/AsistEnv/asist_env/graph). 
 
+* Our `Graph` class inherits from the [NetworkX Graph class](https://networkx.github.io/documentation/networkx-1.9.1/_modules/networkx/classes/graph.html).
+
+* 
