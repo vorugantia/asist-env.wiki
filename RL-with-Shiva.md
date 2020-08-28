@@ -4,7 +4,7 @@ Shiva is a (soon to be) open-source deep RL learning pipeline that offers variou
 
 This tutorial briefly explains how to set up Shiva experiments for our RL environment. In summation, we will [make a custom .ini config file](https://github.com/nflux/Control-Tasks/tree/master/shiva/configs) for our RL environment. For any more information, please refer to the [Shiva project documentation](https://github.com/nflux/Control-Tasks).
 
-#### NOTE: As of 2020, MADDPG is the only algorithm in Shiva that can work with a custom Gym environment, but DQN and PPO should be coming very soon. Please refer to the ICT branch of the Shiva project repo for updates.
+#### NOTE: As of 2020, MADDPG is the only algorithm in Shiva that can work with a custom Gym environment, but DQN and PPO should be coming very soon. Please refer to the ICT branch of the Shiva project repo for updates. This tutorial has been written in context of the MADDPG algo.
 
 ## Requirements
 
@@ -50,7 +50,7 @@ We are now ready to make our own configuration file within Shiva. Firstly, add t
 import AsistEnv
 ```
 
-Now, we will create two .ini files in `Control-Tasks/shiva/configs`. These config files contain the hyperparameters and other options for running RL experiments using a particular algorithm. Here are two example config files needed to run the MADDPG algorithm on our environment. (
+Now, we will create two .ini files in `Control-Tasks/shiva/configs`. These config files contain the hyperparameters and other options for running RL experiments using a particular algorithm. Here are two example config files needed to run the MADDPG algorithm on our environment. 
 (MADDPG is the only algorithm on Shiva that works with a custom environment as of August 2020, but single agent algorithms like PPO or DQN are coming soon. Go to `Control-Tasks/shiva/configs/<algorithm name>`, copy one of the preexisting config files (i.e. `Gym-Cartpole.ini`) and rename it to `Gym-Asist.ini`, and then adjust the hyperparameters accordingly.)
 
 `./MADDPG/Agent-Asist.ini`:
