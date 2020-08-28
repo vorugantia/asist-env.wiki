@@ -1,5 +1,7 @@
 # [DARPA-ASIST](https://www.darpa.mil/program/artificial-social-intelligence-for-successful-teams) graph environment for reinforcement learning
 
+![](https://github.com/vorugantia/asist-env/blob/master/docs/sparky_graph_layout.png)
+
 ## Overview
 
 This environment is a low-fidelity abstraction of the video game Minecraft, built using graphs and Python data structures. It is currently being used to run RL experiments. Currently, we are trying to build models that can closely represent the observed behaviors and mental states of human agents when they play the search & rescue (SAR) scenario in Minecraft.
