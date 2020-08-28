@@ -8,6 +8,11 @@ The graph we propose was based off of a search & rescue map built in Minecraft (
 
 * There are three types of nodes: room node (blue), portal node (orange), victim node (yellow for "critical" victims, green for "non-critical" victims)
 
+* The numeric values of the edges connecting nodes represent the distance between nodes
+
+
+* 
+
 
 ## RL environment definitions
 
