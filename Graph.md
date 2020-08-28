@@ -14,7 +14,7 @@ The graph we propose was based off of a [search & rescue map built in Minecraft]
 
 <p align="center"> room 1 &#8594; portal 1/2 &#8594; portal 2/1 &#8594; room 2 </p>
 
-* Objective is to triage as many victims (visit yellow/green nodes) as possible within a "time limit", (this would be a threshold determined by cost function - see reinforcement learning page.) In the Minecraft SAR scenario, players have 10 minutes to rescue all victims, and the critical victims die after 5 minutes. We try to emulate those aspects in our graph environment.
+* Objective is to triage as many victims (visit yellow/green nodes) as possible within a "time limit", (this would be a threshold determined by cost function - see reinforcement learning page.) In the Minecraft SAR scenario, players have 10 minutes to rescue all victims, and the critical victims die after 5 minutes have elapsed. We try to emulate those aspects in our graph environment.
 
 ## Code organization
 
