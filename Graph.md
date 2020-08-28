@@ -1,6 +1,6 @@
 ![](https://github.com/vorugantia/asist-env/blob/master/docs/sparky_graph_layout.png)
 
-The graph we propose was based off of a search & rescue map built in Minecraft (developed by another research group.) The Minecraft map was translated into a graph in the following fashion:
+The graph we propose was based off of a [search & rescue map built in Minecraft](https://github.com/vorugantia/asist-env/blob/master/docs/sparky_minecraft_layout.png) (developed by another research group.) The Minecraft map was translated into a graph in the following fashion:
 
 ![](https://github.com/vorugantia/asist-env/blob/master/docs/ASIST%20Map%20Graph%20Representation.png)
 
