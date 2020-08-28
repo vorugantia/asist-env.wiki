@@ -10,7 +10,7 @@ The graph we propose was based off of a [search & rescue map built in Minecraft]
 
 * The numeric values of the edges connecting nodes represent the distance between nodes
 
-* Portal nodes connect rooms and also to the different elements of rooms (i.e. any victims in the room, or any adjacent portals that lead to other rooms.) There is a pair of portal nodes for each door in the Minecraft map - each one represents one side of the door and is connected to the elements of one room. Therefore, going from room to room looks like: 
+* Portal nodes connect rooms to each other and also connect to the different elements of rooms (i.e. any victims in the room, or any adjacent portals that lead to other rooms.) There is a pair of portal nodes for each door in the Minecraft map - each one represents one side of the door and is connected to the elements of one room. Therefore, going from room to room looks like: 
 
 <p align="center"> room 1 &#8594; portal 1/2 &#8594; portal 2/1 &#8594; room 2 </p>
 
