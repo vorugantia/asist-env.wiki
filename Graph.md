@@ -20,3 +20,5 @@ The graph we propose was based off of a [search & rescue map built in Minecraft]
 ## RL environment definitions
 
 This section details our current definitions for observation space and action space used for RL experimentation.
+
+While it is subject to change, we are currently trying to perform *model-free RL with a global observation space and a local action space.*
