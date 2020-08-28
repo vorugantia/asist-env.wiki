@@ -14,11 +14,11 @@ The graph we propose was based off of a [search & rescue map built in Minecraft]
 
 <p align="center"> room 1 &#8594; portal 1/2 &#8594; portal 2/1 &#8594; room 2 </p>
 
-* Objective is to triage as many victims (visit yellow/green nodes) as possible within a "time limit", (this would be a threshold determined by cost function - see reinforcement learning page.)
+* Objective is to triage as many victims (visit yellow/green nodes) as possible within a "time limit", (this would be a threshold determined by cost function - see reinforcement learning page.) In the Minecraft SAR scenario, players have 10 minutes to rescue all victims, and the critical victims die after 5 minutes. We try to emulate those aspects in our graph environment.
 
 ## Code organization
 
-The graph data structure and class functions are all located in the [`graph/` folder](https://github.com/vorugantia/asist-env/tree/master/AsistEnv/asist_env/graph). 
+The graph data structure and class functions are all located in the [`graph` folder](https://github.com/vorugantia/asist-env/tree/master/AsistEnv/asist_env/graph). 
 
 * Our `Graph` class inherits from the [NetworkX Graph class](https://networkx.github.io/documentation/networkx-1.9.1/_modules/networkx/classes/graph.html).
 
